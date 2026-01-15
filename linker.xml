@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="PetPetDiscordBot" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.Commands" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.Core" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.Interactions" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.Rest" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.Webhook" preserve="all"></assembly>
+  <assembly fullname="Discord.Net.WebSocket" preserve="all"></assembly>
+  <assembly fullname="Newtonsoft.Json" preserve="all"></assembly>
+</linker>
